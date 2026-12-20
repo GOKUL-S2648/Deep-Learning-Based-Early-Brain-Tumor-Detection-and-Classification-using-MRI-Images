@@ -1,191 +1,127 @@
-# 🧠 NeuroScan AI – Brain Tumor Detection & Explainable AI Platform
+# Smart Hostel Room Allocation Portal
 
-NeuroScan AI is a web-based brain MRI analysis platform designed to support the identification and classification of potential brain tumors. It provides a modern interface for uploading MRI scans, viewing AI-assisted analysis results, and presenting information in an understandable format.
+A web-based hostel management platform designed to simplify student accommodation and hostel administration through a centralized application. The project uses a React frontend, a Node.js and Express backend, and MongoDB for data storage.
 
-The platform explores the application of artificial intelligence and deep learning in medical image analysis through an interactive dashboard and an explainability-oriented workflow.
-
-> **Disclaimer:** This project is intended for educational and research purposes only. It is not a substitute for professional medical diagnosis or treatment.
+> **Note:** Add your deployed frontend and backend URLs in the Live Demo and Deployment sections below.
 
 ---
-
 
 ## 🚀 Live Demo
 
-🔗 https://brainscan-backend-yxhv.onrender.com
+- **Frontend:** `ADD_YOUR_RENDER_FRONTEND_URL_HERE`
+- **Backend API:** `ADD_YOUR_RENDER_BACKEND_URL_HERE`
 
-> Click the link above to access the deployed application.
+Replace the two values above with your actual Render URLs after deployment.
 
+---
 
 ## 🚀 Project Overview
 
-Brain tumors are serious medical conditions that require careful examination of medical images. Analyzing MRI scans manually requires specialized medical knowledge and can be time-consuming.
+Managing hostel accommodation involves maintaining student information, room details, and booking records. Handling these activities manually can become time-consuming and difficult to coordinate.
 
-NeuroScan AI aims to demonstrate how AI-assisted image analysis can support the medical imaging workflow by combining MRI image input, analysis results, and an interactive user interface in one application.
-
-The platform focuses on:
-
-- Brain MRI image analysis
-- AI-assisted tumor detection and classification
-- Interactive results dashboard
-- Explainable AI (XAI)-oriented result presentation
-- Modern and responsive user interface
-- Simplified medical image analysis workflow
-
----
+The Smart Hostel Room Allocation Portal aims to provide a centralized web application for organizing hostel-related information and supporting room allocation workflows. It separates the user interface from backend services and stores application data in MongoDB.
 
 ## 📌 Problem Statement
 
-Manual analysis of brain MRI images requires expertise and can be time-consuming. Interpreting medical images and identifying potential abnormalities requires careful examination by qualified healthcare professionals.
+Manual hostel administration can involve scattered records, repeated data entry, and difficulty tracking room and booking information. A centralized digital platform can make these processes easier to access and manage.
 
-This project explores an AI-assisted approach to brain MRI analysis through a web-based platform.
-
-The system aims to:
-
-- Simplify the MRI image submission process
-- Explore automated brain tumor detection and classification
-- Present analysis results in a clear format
-- Improve the accessibility of AI-assisted medical image analysis
-- Provide an interactive interface for viewing results
-
----
+This project addresses the need for a web-based system that organizes hostel information and provides structured workflows for students and administrators.
 
 ## 🎯 Objectives
 
-The main objectives of NeuroScan AI are:
-
-- Develop a user-friendly brain MRI analysis platform
-- Implement an interface for MRI image submission
-- Integrate the configured AI analysis method
-- Present analysis results in an understandable format
-- Explore explainability-oriented result presentation
-- Develop a modern and responsive dashboard
-- Provide a structured workflow for image analysis
-- Demonstrate the application of AI in healthcare research
-- Document system limitations and encourage professional medical review
+- Develop a centralized hostel room allocation portal.
+- Provide a clear interface for student and administrator workflows.
+- Organize room and booking information.
+- Provide backend APIs for application operations.
+- Store application data using MongoDB.
+- Implement authentication support using JWT.
+- Protect stored passwords using password hashing.
+- Build a maintainable frontend and backend architecture.
+- Deploy the application using a cloud hosting platform.
 
 ---
 
 ## ✨ Key Features
 
-### 🏠 Modern Landing Page
+### 🏠 Hostel Management
 
-The platform includes a landing page that introduces the project and its capabilities.
+- Centralized hostel application interface.
+- Structured access to hostel-related information.
+- Room management through backend APIs.
 
-Features include:
+### 🛏️ Room Management
 
-- Modern healthcare AI design
-- Project introduction and overview
-- Feature highlights
-- Navigation to the analysis workflow
-- Responsive layout
-- Interactive user interface
+- Room-related API module.
+- Organized room information.
+- Backend support for room operations.
 
-### 🧠 Brain MRI Analysis
+### 👨‍🎓 Student Management
 
-The application provides an interface for submitting brain MRI images for analysis.
+- Student-related API module.
+- Structured student information management.
+- Student-facing application workflows.
 
-Features include:
+### 📋 Booking Management
 
-- MRI image input
-- AI-assisted analysis through the configured model or service
-- Display of returned analysis results
-- Loading and error states
-- Organized presentation of results
+- Booking-related API module.
+- Backend support for booking operations.
+- Centralized booking data handling.
 
-### 📊 Interactive Dashboard
+### 🔐 Authentication and Security
 
-The dashboard provides a centralized interface for accessing the application's analysis features.
+- JWT-based authentication support.
+- Password hashing using bcryptjs.
+- Environment-based configuration.
+- Backend API structure for protected operations.
 
-Features include:
+### 📊 User Interface
 
-- Analysis overview
-- MRI-related result presentation
-- Structured information display
-- Interactive dashboard components
-- Consistent navigation
-- Responsive design
+- React-based frontend.
+- Component-based application structure.
+- Vite development and build tooling.
+- Responsive interface design.
 
-### 🔍 Explainable AI (XAI)
-
-Explainable AI focuses on making AI-generated results easier to understand.
-
-The platform is designed to support an explainability-oriented workflow. Specific methods such as Grad-CAM, heatmaps, or attention maps should be documented only if they are implemented in the application.
-
-AI-generated explanations should not be treated as proof that a prediction is medically correct.
-
-### 🎨 User Interface
-
-- React-based frontend
-- Reusable components
-- Consistent visual styling
-- Responsive page layout
-- Clear navigation
-- User-friendly interactions
-
----
-
-## 🧠 AI and Model Approach
-
-The project focuses on AI-assisted brain tumor detection and classification using MRI images.
-
-The exact model architecture and analysis method depend on the implementation used in the repository.
-
-### Main Components
-
-- **Input:** Brain MRI image supported by the application
-- **Processing:** Image submission and analysis through the configured AI service or model
-- **Analysis:** Detection, classification, or image interpretation according to the implemented functionality
-- **Output:** Analysis results displayed through the user interface
-- **Visualization:** Presentation of the returned results in the dashboard
-
-### AI Technology
-
-If Google Gemini API is used in the implementation, it should be described as an external multimodal AI service used for image analysis. It should not be described as a custom-trained brain tumor classification model unless a separate model was trained and evaluated.
-
-If a trained deep-learning model is integrated, document its architecture, dataset, preprocessing steps, and evaluation results based on the actual implementation.
-
-### Medical Limitations
-
-AI-generated outputs may be incorrect. The system is intended for educational and research purposes and must not be used independently for diagnosis, treatment selection, or other clinical decisions.
+> Feature availability and permissions depend on the current implementation. Refer to the source code and API documentation for exact behavior.
 
 ---
 
 ## 🏗️ System Architecture
 
-The high-level workflow for an application using a React frontend and an external AI service is shown below.
-
 ```text
-                 USER
-                   |
-                   v
-          React + TypeScript UI
-                   |
-                   v
-            MRI Image Input
-                   |
-                   v
-        Application Analysis Service
-                   |
-                   v
-       Configured AI / Model Endpoint
-                   |
-                   v
-         Returned Analysis Results
-                   |
-                   v
-          Results Dashboard
+                   STUDENT / ADMIN
+                          |
+                          v
+                 React + Vite Frontend
+                          |
+                     API Requests
+                          |
+                          v
+                  Node.js + Express
+                          |
+             +------------+------------+
+             |            |            |
+             v            v            v
+        Auth Routes   Room Routes  Student Routes
+             |            |            |
+             +------------+------------+
+                          |
+                          v
+                    Booking Routes
+                          |
+                          v
+                       Mongoose
+                          |
+                          v
+                      MongoDB
 ```
-
-If the repository includes a separate backend, database, or locally hosted model, update this architecture to reflect the actual implementation.
 
 ### Architecture Benefits
 
-- Modular application structure
-- Separation of user interface and analysis logic
-- Reusable components
-- Organized result presentation
-- Easier maintenance
-- Potential for future expansion
+- Separation of frontend and backend.
+- Modular API organization.
+- Centralized database access.
+- Easier maintenance and debugging.
+- Scope for future feature expansion.
 
 ---
 
@@ -194,55 +130,63 @@ If the repository includes a separate backend, database, or locally hosted model
 ### Frontend
 
 - React
-- TypeScript
 - Vite
-- Tailwind CSS or standard CSS, depending on the implementation
-- React components and hooks
+- JavaScript
+- React Router
+- Axios
+- Lucide React
 
-### AI and Image Analysis
-
-- Google Gemini API, if configured
-- Deep-learning model, if separately implemented
-- MRI image analysis workflow
-
-### Development Tools
+### Backend
 
 - Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT)
+- bcryptjs
+- dotenv
+- CORS
+
+### Tools and Platforms
+
+- Visual Studio Code
 - npm
 - Git
 - GitHub
-- Visual Studio Code
-
-### Deployment
-
-- The hosting provider configured for the application
-- Backend hosting, if a separate backend is used
+- Render
+- MongoDB Atlas
 
 ---
 
 ## 📂 Project Structure
 
-The following is a representative structure for a React and Vite project. Adjust it to match the actual repository.
-
 ```text
-neuroscan-ai/
+Smart-Hostel-Portal/
 │
-├── public/
+├── client/                     # React + Vite frontend
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
 │
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css
+├── server/                     # Node.js + Express backend
+│   ├── config/                 # Database configuration
+│   ├── controllers/            # Request handlers
+│   ├── middleware/             # Middleware
+│   ├── models/                 # Mongoose models
+│   ├── routes/                 # API route definitions
+│   ├── server.js               # Backend entry point
+│   ├── seedAdmin.js            # Admin seeding utility
+│   └── package.json
 │
-├── .env.example
-├── index.html
+├── docs/
+│   ├── API_DOCUMENTATION.md
+│   ├── DATABASE_SCHEMA.md
+│   └── TESTING.md
+│
+├── .gitignore
 ├── package.json
-├── tsconfig.json
-├── vite.config.ts
 └── README.md
 ```
 
@@ -250,38 +194,44 @@ neuroscan-ai/
 
 ## ⚙️ Installation and Setup
 
+### Prerequisites
+
+Install the following:
+
+- Node.js (LTS version recommended)
+- npm
+- MongoDB or MongoDB Atlas account
+- Git
+
 ### 1. Clone the Repository
 
-Replace the placeholder URL with the actual GitHub repository URL.
-
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd neuroscan-ai
+git clone https://github.com/GOKUL-S2648/hostelroom.git
+cd hostelroom
 ```
 
-### 2. Install Dependencies
+### 2. Install Frontend Dependencies
 
 ```bash
+cd client
 npm install
 ```
 
-### 3. Configure Environment Variables
+### 3. Configure Frontend Environment
 
-Create a `.env` file in the project root if the application requires environment variables.
+Create a `.env` file inside the `client` directory if the frontend uses an environment variable for the backend API URL.
 
-Example, only if this matches the variable name expected by your code:
+Example:
 
 ```env
-VITE_GEMINI_API_KEY=your_gemini_api_key
+VITE_API_URL=http://localhost:5000
 ```
 
-Use the exact environment variable name referenced in the source code.
+Use the exact environment variable name referenced by the frontend source code. Vite variables prefixed with `VITE_` are exposed to browser code. Never place database credentials or JWT secrets in frontend environment variables.
 
-**Security note:** Variables beginning with `VITE_` are exposed to client-side code. Do not use this approach to keep a private API key secret in a production application. For production, use a backend service that stores the key securely.
+### 4. Run the Frontend
 
-Never upload real API keys or credentials to GitHub.
-
-### 4. Run the Application
+From the `client` directory:
 
 ```bash
 npm run dev
@@ -293,81 +243,174 @@ Open the local URL displayed in the terminal. Vite commonly uses:
 http://localhost:5173
 ```
 
-### 5. Build the Application
+### 5. Install Backend Dependencies
+
+Open another terminal from the project root:
 
 ```bash
-npm run build
+cd server
+npm install
 ```
 
-If the project defines a preview script, run:
+### 6. Configure Backend Environment
+
+Create a `.env` file inside the `server` directory.
+
+Example:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_long_random_secret
+NODE_ENV=development
+```
+
+Replace the example values with your own configuration. Do not commit the real `.env` file to GitHub.
+
+### 7. Run the Backend
+
+From the `server` directory:
 
 ```bash
-npm run preview
+npm run dev
+```
+
+The backend uses the configured port, or port `5000` if no port is provided.
+
+Local API base URL:
+
+```text
+http://localhost:5000
 ```
 
 ---
 
-## 🔐 Security and Privacy
+## 🔌 Backend API Route Groups
 
-- Never commit API keys or private credentials.
-- Keep `.env` files out of version control.
-- Use secure backend handling for private API credentials.
-- Validate uploaded files.
-- Avoid uploading identifiable patient data without appropriate authorization.
-- Review the external AI provider's data-handling policies before transmitting medical images.
-- Use anonymized or synthetic images for demonstrations when possible.
+The backend mounts the following route groups:
+
+| Base Route | Description |
+|---|---|
+| `/api/auth` | Authentication operations |
+| `/api/rooms` | Room-related operations |
+| `/api/bookings` | Booking-related operations |
+| `/api/students` | Student-related operations |
+
+For endpoint methods, request formats, parameters, and response examples, refer to [`docs/API_DOCUMENTATION.md`](docs/API_DOCUMENTATION.md).
 
 ---
 
 ## 🌐 Deployment
 
-The frontend can be deployed to a hosting platform that supports Vite applications.
+The application can be hosted on Render using separate frontend and backend services.
 
-Typical build settings:
+### Frontend Deployment – Render Static Site
 
-- **Build command:** `npm run build`
-- **Output directory:** `dist`
+| Setting | Value |
+|---|---|
+| Service Type | Static Site |
+| Repository | `GOKUL-S2648/hostelroom` |
+| Branch | `main` |
+| Root Directory | `client` |
+| Build Command | `npm install && npm run build` |
+| Publish Directory | `dist` |
 
-Configure required environment variables through the hosting provider's settings.
+Configure the frontend API URL in Render using the environment variable expected by the source code, for example:
 
-If the application uses a separate backend, deploy it separately and configure the frontend API URL according to the application's source code.
+```env
+VITE_API_URL=YOUR_DEPLOYED_BACKEND_URL
+```
 
-Add the live demo URL to this README only after deployment has been completed and verified.
+### Backend Deployment – Render Web Service
+
+| Setting | Value |
+|---|---|
+| Service Type | Web Service |
+| Repository | `GOKUL-S2648/hostelroom` |
+| Branch | `main` |
+| Root Directory | `server` |
+| Build Command | `npm install` |
+| Start Command | `npm start` |
+
+Configure these backend environment variables in Render:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_long_random_secret
+NODE_ENV=production
+```
+
+The backend should listen on the port supplied by Render through `process.env.PORT`.
+
+### After Deployment
+
+1. Copy the deployed backend URL.
+2. Set it as the frontend API environment variable in Render.
+3. Redeploy the frontend if the environment variable changes.
+4. Confirm that the backend can connect to MongoDB.
+5. Test student and administrator workflows through the deployed frontend.
+
+### Deployment Links
+
+Update these links with your actual Render URLs:
+
+- **Frontend:** `ADD_YOUR_RENDER_FRONTEND_URL_HERE`
+- **Backend:** `ADD_YOUR_RENDER_BACKEND_URL_HERE`
 
 ---
 
-## 🧪 Testing and Evaluation
+## 🔐 Security Considerations
 
-The application should be tested for:
+- Keep `.env` files out of Git version control.
+- Never publish MongoDB credentials or JWT secrets.
+- Use strong, unique secrets in production.
+- Store private credentials in Render environment settings.
+- Validate incoming API requests on the backend.
+- Apply authorization checks to protected operations.
+- Restrict database network access where practical.
+- Do not commit `node_modules` or generated build files.
+- Review administrator account creation and credential handling before production use.
 
-- Valid MRI image input
-- Unsupported file formats
-- Empty image submissions
-- Successful analysis responses
-- API errors and unavailable services
-- Loading and error states
-- Correct display of analysis results
-- Responsive user interface behavior
+---
 
-If a trained model is used, evaluate it using a suitable test dataset and report verified metrics such as accuracy, precision, recall, F1-score, and a confusion matrix.
+## 🧪 Testing
 
-Do not report unverified performance figures or claim clinical validation without supporting evidence.
+Test the application before release:
+
+- Frontend loading and navigation.
+- Authentication and invalid login attempts.
+- Protected API access and authorization.
+- Room-related operations.
+- Booking-related operations.
+- Student-related operations.
+- Database connection and failure handling.
+- Invalid and missing request data.
+- Frontend-to-backend API connectivity.
+- Responsive behavior on different screen sizes.
+
+Record test results based on actual execution. Do not claim tests have passed unless they have been performed.
 
 ---
 
 ## 🔮 Future Enhancements
 
-- Integrate a validated brain MRI classification model
-- Add image preprocessing and quality checks
-- Implement Grad-CAM or another suitable explanation method
-- Improve structured result visualization
-- Add secure analysis history
-- Improve input validation and error handling
-- Add automated software tests
-- Evaluate model performance on suitable datasets
-- Improve backend security and API-key management
-- Conduct further research with appropriate medical expertise
+- Additional hostel administration workflows.
+- Improved student support and query handling.
+- More detailed room availability and allocation views.
+- Notifications for booking and allocation updates.
+- Enhanced reporting and administrative dashboards.
+- Automated API and frontend tests.
+- Improved audit logging and security controls.
+- Additional accessibility and usability improvements.
 
 ---
 
+## 👨‍💻 Repository
 
+**GitHub:** https://github.com/GOKUL-S2648/hostelroom
+
+---
+
+## 📄 Disclaimer
+
+This project is developed for academic and learning purposes. Before production use, it should undergo appropriate security reviews, data protection checks, testing, and operational monitoring.
